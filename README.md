@@ -1,8 +1,4 @@
 Desafio Extra – Ciclo 2 – Introdução à Inteligência Artificial
-Marcelo Marcondes Marin
-CPF: 130.129.078-58
-(11) 96477-9218
-Endereço: Rua Merentina Vieira dos Santos, 250 – Rio vermelho – Florianópolis - SC
 Documentação do Projeto - Análise Exploratória de dados e modelo preditivo de IA para cancelamento de reservas de hotéis
 
 Projeto: Previsão de cancelamento de reservas de hotéis utilizando Inteligência Artificial
